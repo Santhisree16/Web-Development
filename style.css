@@ -1,0 +1,11 @@
+*{
+    margin:0;
+    padding:0;
+    background-color: orchid;
+}
+.navbar{
+    display:flex;
+    background: #16913f;
+    color:white;
+    justify-content:center;
+}
